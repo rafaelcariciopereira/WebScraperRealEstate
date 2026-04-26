@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(NUL)",
+      "Bash(dir /B /S C:UsersDELLDesktopProjetoRemax*.py)",
+      "Bash(mkdir:*)",
+      "Bash(python -m py_compile:*)",
+      "Bash(python:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}

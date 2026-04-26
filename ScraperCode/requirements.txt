@@ -1,0 +1,10 @@
+# Dependências do ZAP Imóveis Scraper
+
+# Framework de automação de navegador
+playwright>=1.40.0
+
+# Técnicas anti-detecção para evitar bloqueios
+playwright-stealth>=1.0.0
+
+# Nota: Após instalar as dependências, execute:
+# playwright install chromium

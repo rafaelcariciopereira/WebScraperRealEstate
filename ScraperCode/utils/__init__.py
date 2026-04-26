@@ -1,0 +1,3 @@
+"""
+Utilitários gerais do projeto.
+"""
